@@ -18,5 +18,6 @@ bash install-cran.sh
 bash rproject_sys.sh
 bash rproject.sh
 bash install-github.sh
+bash shellcheck.sh
 bash check.sh
 bash post.sh
